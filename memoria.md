@@ -19,9 +19,9 @@ Entre los mensajes reales estuvieron «Haz esto», acompañado del enunciado com
 
 ## Revisión y pruebas
 
-Las pruebas de navegador se ejecutaron en Chrome con los emuladores oficiales de Authentication, Firestore y Hosting. Se usaron datos ficticios y una contraseña aleatoria. Se probó el formulario vacío, correo mal formado, claves distintas, mostrar y ocultar la clave, alta completa, contraseña incorrecta, acceso correcto, persistencia tras recargar, cierre de sesión y la vista de 375 px. Las cinco capturas documentan esos estados.
+Las pruebas de navegador se ejecutaron en Chrome con los emuladores oficiales de Authentication, Firestore y Hosting. Se usaron datos ficticios y una contraseña aleatoria. Se probó el formulario vacío, correo mal formado, claves distintas, mostrar y ocultar la clave, alta completa, contraseña incorrecta, acceso correcto, persistencia tras recargar, cierre de sesión y la vista de 375 px. El mismo recorrido se repitió en la web pública con una cuenta ficticia. Las cinco capturas de la entrega corresponden a esta última prueba.
 
-La configuración exigió instalar la CLI y disponer de Java 21 para Firestore. Para la plataforma remota, Google Cloud exigió aceptar sus condiciones y Firebase requirió un paso adicional de vinculación. Las capturas locales son reproducibles sin credenciales de administración.
+La configuración exigió instalar la CLI y disponer de Java 21 para Firestore. Para la plataforma remota, Google Cloud exigió aceptar sus condiciones y Firebase requirió un paso adicional de vinculación. El proyecto quedó vinculado en el plan Spark. Se activó Correo/Contraseña y se desplegaron Hosting y las reglas de la base predeterminada en europe-west1. La sesión pública mostró el perfil y la fecha de acceso después de autenticar al usuario.
 
 ## Revisión personal para la entrega
 
@@ -31,3 +31,4 @@ Abre `cuentas.js` en VS Code y sigue un alta desde `validar` hasta `guardarPerfi
 
 - [Autenticación con contraseña en Firebase](https://firebase.google.com/docs/auth/web/password-auth)
 - [Condiciones en las reglas de seguridad de Firestore](https://firebase.google.com/docs/firestore/security/rules-conditions)
+

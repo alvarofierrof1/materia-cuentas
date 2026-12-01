@@ -2,6 +2,8 @@
 
 Aplicación académica de arquitectura italiana. La portada conserva el atlas Bento y añade el enlace **Cuenta** para crear un perfil, iniciar sesión y consultar los cinco accesos más recientes. Utiliza datos ficticios durante la evaluación.
 
+[Abrir la aplicación publicada en Firebase Hosting](https://materia-atlas-7e42.web.app/). Para evaluar el flujo, entra en **Cuenta**, registra un perfil ficticio y consulta el historial después de iniciar sesión.
+
 ## Probar en local
 
 Con Node.js 22 o superior, la CLI de Firebase y Java 21 en el PATH, abre esta carpeta en VS Code y ejecuta:
@@ -22,3 +24,4 @@ Abre <http://127.0.0.1:8176>. Los emuladores arrancan con datos temporales. Elig
 ## Despliegue en Firebase
 
 En un proyecto de Firebase, registra una aplicación web, habilita el proveedor Correo/Contraseña y crea la base de datos predeterminada de Cloud Firestore en modo nativo. Publica con `firebase deploy --only firestore:rules,hosting --project ID_DEL_PROYECTO`. En el dominio de Hosting, la web obtiene la configuración pública de su proyecto desde `/__/firebase/init.json`. GitHub conserva el código fuente.
+
