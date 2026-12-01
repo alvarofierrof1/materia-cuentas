@@ -6,7 +6,7 @@ El proyecto partió del atlas Bento de arquitectura italiana. El objetivo fue a�
 
 ## Herramientas e instrucciones
 
-El proyecto se abrió en Visual Studio Code. La asistencia se realizó con Codex de OpenAI, basado en GPT-6, desde la aplicación de escritorio y sobre los mismos archivos del editor. No se contrató una API adicional. La modalidad de facturación de la cuenta de Codex no fue verificada. Firebase proporciona el backend y los emuladores, y GitHub almacena la entrega.
+El proyecto se abrió en Visual Studio Code. La asistencia se realizó con Codex de OpenAI, basado en GPT-6, desde la aplicación de escritorio y sobre los mismos archivos del editor. No se contrató una API adicional. Codex se utilizó durante el periodo de prueba de un plan de pago de OpenAI. Firebase proporciona el backend y los emuladores, y GitHub almacena la entrega.
 
 Entre los mensajes reales estuvieron «Haz esto», acompañado del enunciado completo, y «Sigue haciendo la tarea y luego subela agithub». Dos instrucciones literales del contexto que guiaron decisiones de implementación fueron «La aplicación deberá mantener una coherencia estética con la página web desarrollada en la tarea anterior» y «No se deberán almacenar contraseñas en Firestore ni en ningún otro almacenamiento propio de la aplicación». El primero condujo a reutilizar el atlas. El segundo determinó la separación entre credenciales y perfil.
 
