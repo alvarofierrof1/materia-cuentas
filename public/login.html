@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Iniciar sesión · Materia</title><link rel="stylesheet" href="cuentas.css">
+<script defer src="sdk/firebase-app-compat.js"></script><script defer src="sdk/firebase-auth-compat.js"></script><script defer src="sdk/firebase-firestore-compat.js"></script><script defer src="cuentas.js"></script></head>
+<body><header><a class="marca" href="index.html">Materia</a><a class="acceso" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></svg>Cuenta</a></header>
+<main class="layout"><figure class="lamina"><img src="img/luz.jpg" alt="Luz natural en el interior del Panteón"><figcaption><small>ROMA</small>El Panteón</figcaption></figure>
+<section class="panel-cuenta"><h1>Iniciar sesión</h1>
+<form id="login" method="post" novalidate><div class="campos"><div class="campo ancho" data-campo="correo">
+  <label for="correo">Correo electrónico</label>
+  <div class="entrada correo"><span aria-hidden="true">@</span><input id="correo" name="correo" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@ejemplo.com" aria-describedby="correo-error"></div>
+  <small class="error" id="correo-error"></small>
+</div>
+<div class="campo ancho" data-campo="clave">
+  <label for="clave">Contraseña</label>
+  <div class="entrada clave"><input id="clave" name="clave" type="password" autocomplete="current-password" required  aria-describedby="clave-error"><button type="button" class="alternar" aria-controls="clave" aria-label="Mostrar contraseña">Mostrar</button></div>
+  <small class="error" id="clave-error"></small>
+</div></div>
+
+<button class="accion" type="submit" disabled>Iniciar sesión</button></form>
+<p id="estado" role="status" aria-live="polite"></p><noscript>Activa JavaScript para utilizar la cuenta.</noscript>
+<section id="sesion" hidden><p id="identidad"></p><h2>Últimos accesos</h2><ul id="historial"></ul><button class="accion" type="button" id="salir">Cerrar sesión</button></section>
+<p class="pie-cuenta">¿Primera visita? <a href="registro.html">Crear cuenta</a></p>
+<p class="pie-cuenta"><a href="index.html">Volver al atlas</a></p></section></main>
+</body></html>

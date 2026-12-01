@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light dark;
+  --papel: #f9f7f1;
+  --tinta: #282821;
+  --piedra: #eae6db;
+  --suave: #dedacb;
+  --linea: #b7b2a5;
+  --detalle: #9c442e;
+  --barro: #a64b34;
+  --hoja: #354d40;
+  --blanco: #fffaf1;
+  --radio: clamp(12px, 1.4vw, 22px);
+  --calle: clamp(6px, .75vw, 14px);
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: 'Segoe UI', Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papel: #181b17;
+    --tinta: #f5efe2;
+    --piedra: #30342e;
+    --suave: #393e35;
+    --linea: #62685d;
+    --detalle: #ec9c78;
+    --barro: #783c30;
+    --hoja: #314a3c;
+  }
+}

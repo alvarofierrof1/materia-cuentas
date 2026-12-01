@@ -1,0 +1,64 @@
+@import url("variables.css");
+
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1680px; padding: 0 clamp(12px, 3vw, 56px); background: var(--papel); color: var(--tinta); font: 1rem/1.4 var(--sans); }
+header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--linea); font-size: .88rem; }
+.marca { font: bold 1.7rem var(--serif); letter-spacing: -.08em; }
+h1, h2, p, figure { margin: 0; }
+h1 { margin-block: .38em; font: normal clamp(3rem, 6vw, 6rem)/1.03 var(--serif); letter-spacing: -.065em; }
+h1 em { font-weight: normal; color: var(--detalle); }
+.bento { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr); gap: var(--calle); }
+.panel { display: grid; min-width: 0; gap: var(--calle); }
+.lateral { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(clamp(96px, 8.6vw, 145px), auto)); }
+.centro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr); grid-template-rows: repeat(3, minmax(0, 1fr)); }
+.celda {
+  min-width: 0; position: relative; border-radius: var(--radio); overflow: hidden;
+  display: grid; align-content: center; justify-items: center; padding: .7rem;
+  background: var(--piedra); text-align: center;
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+@media (any-hover: hover) {
+  .celda:hover {
+    z-index: 1;
+    transform: translateY(-4px);
+    box-shadow: 0 0 0 2px var(--detalle), 0 7px 16px #0003;
+  }
+  .celda:hover img { transform: scale(1.07); }
+}
+.banda, .alta, .principal { grid-column: 1 / -1; }
+.alta, .principal { grid-row: span 2; }
+.terracota, .oliva { color: var(--blanco); }
+.terracota { background: var(--barro); }
+.oliva { background: var(--hoja); }
+.etiqueta, figcaption small { display: block; font: 600 .72rem/1.35 var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+h2 { font: normal clamp(1.65rem, 3vw, 3.8rem)/1.12 var(--serif); }
+.ficha { gap: .55rem; }
+.ficha strong { font-size: clamp(.74rem, 1.05vw, 1.1rem); }
+.nota { background: var(--suave); }
+.nota p { font: italic clamp(1rem, 1.6vw, 1.75rem)/1.1 var(--serif); max-width: 12ch; }
+.ficha i { display: block; width: clamp(24px, 3vw, 50px); height: clamp(21px, 2.7vw, 45px); color: var(--detalle); }
+.arco { border: 4px solid; border-bottom: 0; border-radius: 50% 50% 0 0; }
+.pilar { background: currentColor; clip-path: polygon(20% 0,80% 0,80% 100%,20% 100%); }
+.circulo { border-radius: 50%; border: 3px solid; }
+.haz { background: currentColor; clip-path: polygon(72% 0,88% 0,45% 100%,5% 100%); }
+.ficha .serie { width: auto; font: 1.75rem/1 var(--serif); letter-spacing: -.16em; }
+.lineas { background: repeating-linear-gradient(130deg, transparent 0 6px, currentColor 6px 8px); }
+.foto {
+  padding: 0; align-content: end; justify-items: start; text-align: left;
+  & img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 320ms ease; }
+  & figcaption { position: relative; width: 100%; color: white; padding: 2rem .85rem .75rem; background: linear-gradient(transparent, #000c); font: normal clamp(1.2rem, 2vw, 2.4rem)/1.08 var(--serif); }
+  & small { margin-bottom: .28rem; }
+}
+.principal figcaption { font-size: clamp(2.2rem, 4vw, 4.8rem); padding-left: 1.2rem; }
+footer { border-top: 1px solid var(--linea); padding: 1rem 0 2rem; margin-top: 1.5rem; font-size: .85rem; }
+summary { cursor: pointer; width: fit-content; }
+a { color: inherit; }
+@media (max-width: 700px) {
+  .bento { grid-template-columns: minmax(0, 1fr); }
+  .lateral { grid-template-rows: repeat(4, minmax(85px, auto)); }
+  .centro { grid-template-rows: repeat(3, minmax(110px, auto)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .celda, .celda img { transition: none; }
+  .celda:hover, .celda:hover img { transform: none; }
+}

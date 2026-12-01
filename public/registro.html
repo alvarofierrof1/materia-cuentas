@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Crear cuenta · Materia</title><link rel="stylesheet" href="cuentas.css">
+<script defer src="sdk/firebase-app-compat.js"></script><script defer src="sdk/firebase-auth-compat.js"></script><script defer src="sdk/firebase-firestore-compat.js"></script><script defer src="cuentas.js"></script></head>
+<body><header><a class="marca" href="index.html">Materia</a><a class="acceso" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></svg>Cuenta</a></header>
+<main class="layout"><figure class="lamina"><img src="img/ritmo.jpg" alt="Arcos de piedra en la fachada del Palazzo della Civiltà Italiana"><figcaption><small>ROMA</small>Palazzo della Civiltà Italiana</figcaption></figure>
+<section class="panel-cuenta"><h1>Crear cuenta</h1>
+<form id="registro" method="post" novalidate><div class="campos"><div class="campo" data-campo="nombre">
+  <label for="nombre">Nombre</label>
+  <div class="entrada "><input id="nombre" name="nombre" type="text" autocomplete="given-name" required maxlength="80" aria-describedby="nombre-error"></div>
+  <small class="error" id="nombre-error"></small>
+</div>
+<div class="campo" data-campo="apellidos">
+  <label for="apellidos">Apellidos</label>
+  <div class="entrada "><input id="apellidos" name="apellidos" type="text" autocomplete="family-name" required maxlength="120" aria-describedby="apellidos-error"></div>
+  <small class="error" id="apellidos-error"></small>
+</div>
+<div class="campo ancho" data-campo="correo">
+  <label for="correo">Correo electrónico</label>
+  <div class="entrada correo"><span aria-hidden="true">@</span><input id="correo" name="correo" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@ejemplo.com" aria-describedby="correo-error"></div>
+  <small class="error" id="correo-error"></small>
+</div>
+<div class="campo ancho" data-campo="clave">
+  <label for="clave">Contraseña</label>
+  <div class="entrada clave"><input id="clave" name="clave" type="password" autocomplete="new-password" required minlength="6" aria-describedby="clave-ayuda clave-error"><button type="button" class="alternar" aria-controls="clave" aria-label="Mostrar contraseña">Mostrar</button></div>
+  <small class="ayuda" id="clave-ayuda">Al menos 6 caracteres.</small><small class="error" id="clave-error"></small>
+</div>
+<div class="campo ancho" data-campo="repetir">
+  <label for="repetir">Repetir contraseña</label>
+  <div class="entrada clave"><input id="repetir" name="repetir" type="password" autocomplete="new-password" required  aria-describedby="repetir-error"><button type="button" class="alternar" aria-controls="repetir" aria-label="Mostrar repetir contraseña">Mostrar</button></div>
+  <small class="error" id="repetir-error"></small>
+</div>
+<div class="campo ancho" data-campo="anio">
+  <label for="anio">Año de nacimiento</label>
+  <div class="entrada "><input id="anio" name="anio" type="number" autocomplete="bday-year" required min="1900" step="1" aria-describedby="anio-error"></div>
+  <small class="error" id="anio-error"></small>
+</div>
+<div class="campo ancho" data-campo="direccion">
+  <label for="direccion">Dirección postal</label>
+  <div class="entrada "><input id="direccion" name="direccion" type="text" autocomplete="street-address" required maxlength="240" aria-describedby="direccion-error"></div>
+  <small class="error" id="direccion-error"></small>
+</div></div>
+<details class="aviso"><summary>Cómo se utilizan tus datos</summary><p>Esta práctica académica sirve para probar el alta y el acceso al atlas. Utiliza datos ficticios. Firebase Authentication gestiona el correo y la contraseña. Firestore conserva el perfil y las fechas de acceso para mostrártelas al identificarte. Al terminar la evaluación, el responsable de la práctica debe borrar las cuentas y sus registros. Para solicitar acceso, rectificación o supresión, contacta con quien te ha facilitado la práctica por el aula virtual.</p></details>
+<button class="accion" type="submit" disabled>Crear cuenta</button></form>
+<p id="estado" role="status" aria-live="polite"></p><noscript>Activa JavaScript para utilizar la cuenta.</noscript>
+<section id="sesion" hidden><p id="identidad"></p><h2>Últimos accesos</h2><ul id="historial"></ul><button class="accion" type="button" id="salir">Cerrar sesión</button></section>
+<p class="pie-cuenta">¿Ya tienes cuenta? <a href="login.html">Iniciar sesión</a></p>
+<p class="pie-cuenta"><a href="index.html">Volver al atlas</a></p></section></main>
+</body></html>
